@@ -1,0 +1,251 @@
+
+
+* {
+    box-sizing: border-box; 
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Consolas', 'Courier New', Courier, monospace; 
+    background-color: #5c5f69; 
+    color: #c5c6c7; 
+    padding: 25px;
+    line-height: 1.7;
+}
+
+
+
+
+header {
+    background-image: url('header.jpg');
+    background-size: cover;
+    background-position: center;
+    border: 3px solid #ff4d4d; 
+    border-radius: 4px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.8);
+}
+
+.he {
+    background-color: rgba(0, 0, 0, 0.75); 
+    padding: 50px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3.8rem;
+    color: #ffffff;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 8px rgba(255, 77, 77, 0.5); 
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #ff4d4d;
+    margin-top: 15px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+
+
+nav {
+    background-image: url('nav.jpg'); 
+    background-color: #1f2833;
+    background-size: auto;
+    padding: 15px 30px;
+    border: 2px solid #45f3ff; 
+    border-radius: 4px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.25rem;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #45f3ff;
+    letter-spacing: 1px;
+}
+
+
+.mEE {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+
+section {
+
+    flex: 3; 
+    background-image: url('sec.jpg'); 
+    background-color: #15161e;
+    border: 2px solid #2a2c39;
+    border-radius: 6px;
+    padding: 35px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7);
+}
+
+
+.content-box {
+    background-color: rgba(11, 12, 16, 0.9); 
+    padding: 25px;
+    border-left: 5px solid #45f3ff; 
+    border-radius: 4px;
+    margin: 25px 0;
+}
+
+section h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    border-bottom: 1px dashed #45f3ff;
+    padding-bottom: 5px;
+}
+
+section p {
+    color: #c5c6c7;
+    margin-bottom: 15px;
+    text-align: justify;
+    font-size: 1.05rem;
+}
+
+section ul {
+    list-style-position: inside;
+    margin-left: 10px;
+    margin-bottom: 15px;
+}
+
+section ul li {
+    margin-bottom: 10px;
+    color: #e5e7eb;
+}
+
+
+
+.table-container {
+    margin: 25px 0;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #0b0c10;
+}
+
+th, td {
+    padding: 14px 18px;
+    border: 1px solid #2a2c39;
+    text-align: left;
+}
+
+th {
+    background-color: #1f2833;
+    color: #45f3ff;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+}
+
+td {
+    color: #e5e7eb;
+    font-size: 1rem;
+}
+
+tr:nth-child(even) {
+    background-color: #11141a; 
+}
+
+
+
+
+aside {
+   height: max-content;
+    flex: 1; 
+    background-image: url('asidre.jpg'); 
+    background-color: #1f2833;
+    border: 2px solid #45f3ff;
+    border-radius: 6px;
+    padding: 30px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7);
+}
+
+.aside-box {
+    background-color: rgba(11, 12, 16, 0.92); 
+    padding: 20px;
+    border-radius: 4px;
+    border: 1px solid #2a2c39;
+}
+
+aside h3 {
+    color: #ffffff;
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+}
+
+aside p {
+    font-size: 0.95rem;
+    color: #c5c6c7;
+    margin-bottom: 15px;
+}
+
+.aside-list {
+    list-style-type: square;
+    list-style-position: inside;
+}
+
+.aside-list li {
+    margin-bottom: 12px;
+    color: #e5e7eb;
+    font-size: 0.95rem;
+}
+
+
+
+
+footer {
+    background-image: url('foter.jpg'); 
+    background-color: #0b0c10;
+    background-size: cover;
+    border: 3px solid #ff4d4d;
+    border-radius: 4px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.8);
+}
+
+.fot {
+    background-color: rgba(0, 0, 0, 0.8); 
+    padding: 30px;
+    color: #ffffff;
+}
+
+footer p {
+    font-size: 1.2rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.credi {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 1rem;
+    color: #ff4d4d; 
+}
